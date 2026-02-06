@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>E46 Clubhouse</title>
+  <meta name="description" content="E46 Clubhouse – Community, Treffen, Wall of Fame." />
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <img class="brand-mark" src="./assets/logo-placeholder.svg" alt="E46 Clubhouse Logo" />
+        <span class="brand-name">E46 Clubhouse</span>
+      </a>
+
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#join">Join</a>
+        <a href="#events">Treffen</a>
+        <a href="#wall">Wall of Fame</a>
+        <a href="#contact">Kontakt</a>
+      </nav>
+
+      <button class="nav-toggle" aria-label="Menü öffnen" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Mehr als nur E46. <span class="grad">Gemeinschaft.</span></h1>
+          <p>
+            Willkommen bei <strong>E46 Clubhouse</strong> – sauberer Vibe, klare Werte, starke Builds.
+            Respektvoll, hilfsbereit, ohne Drama.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn primary" href="#join">Jetzt beitreten</a>
+            <a class="btn" href="#events">Nächstes Treffen</a>
+          </div>
+
+          <div class="chips">
+            <span class="chip">🔥 Builds</span>
+            <span class="chip">🧰 Technik</span>
+            <span class="chip">📸 Fotos</span>
+            <span class="chip">🤝 Community</span>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="card">
+            <div class="card-top">
+              <div>
+                <p class="muted">Status</p>
+                <p class="big">Live / Beta</p>
+              </div>
+              <span class="pill">HTML</span>
+            </div>
+            <div class="stats">
+              <div class="stat">
+                <p class="muted">Member</p>
+                <p class="big" id="memberCount">500+</p>
+              </div>
+              <div class="stat">
+                <p class="muted">Treffen</p>
+                <p class="big">2026</p>
+              </div>
+            </div>
+            <p class="muted small">
+              Startseite ist bewusst schlank. Später kannst du hier Unterseiten, Galerie und Formulare ausbauen.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="hero-glow" aria-hidden="true"></div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>Worum es geht</h2>
+        <div class="grid-3">
+          <div class="panel">
+            <h3>Community</h3>
+            <p>Ein Ort, an dem man sich gegenseitig hilft – ehrlich, respektvoll und mit Herz.</p>
+          </div>
+          <div class="panel">
+            <h3>Treffen & Aktionen</h3>
+            <p>Wir planen sauber, halten Regeln ein und sorgen dafür, dass jeder entspannt ankommt.</p>
+          </div>
+          <div class="panel">
+            <h3>Wall of Fame</h3>
+            <p>Builds & Fotos, die knallen. Wer liefert, bekommt Spotlight.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="join" class="section alt">
+      <div class="container">
+        <h2>Join</h2>
+        <p class="muted">
+          Noch ohne Backend: Das Formular zeigt dir schon, wie es später aussehen kann.
+          Für den Start kannst du stattdessen deine Links eintragen (WhatsApp, Insta, TikTok).
+        </p>
+
+        <div class="grid-2">
+          <div class="panel">
+            <h3>Beitritt anfragen</h3>
+            <form id="joinForm" class="form">
+              <label>
+                Name
+                <input name="name" required placeholder="Dein Name" />
+              </label>
+              <label>
+                Instagram (optional)
+                <input name="instagram" placeholder="@deinhandle" />
+              </label>
+              <label>
+                Handy (optional)
+                <input name="phone" inputmode="tel" placeholder="+49 ..." />
+              </label>
+              <label>
+                Nachricht (optional)
+                <textarea name="message" rows="4" placeholder="Kurz zu dir / deinem E46 ..."></textarea>
+              </label>
+              <button class="btn primary" type="submit">Absenden (Demo)</button>
+              <p class="muted small" id="joinHint">Demo-Modus: Speichert lokal im Browser.</p>
+            </form>
+          </div>
+
+          <div class="panel">
+            <h3>Deine Links</h3>
+            <p>Hier kannst du später die echten Links eintragen. Aktuell sind Platzhalter drin.</p>
+            <div class="links">
+              <a class="link" href="#" id="linkWhatsapp">WhatsApp Gruppe</a>
+              <a class="link" href="#" id="linkInsta">Instagram</a>
+              <a class="link" href="#" id="linkTikTok">TikTok</a>
+              <a class="link" href="#" id="linkWebsite">Website</a>
+            </div>
+
+            <div class="note">
+              <p><strong>Tipp:</strong> Sobald du willst, bauen wir daraus ein echtes Formular (E-Mail, Telegram, DB) – über Coolify super easy.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="events" class="section">
+      <div class="container">
+        <h2>Treffen</h2>
+        <div class="panel">
+          <div class="event">
+            <div>
+              <p class="muted">Nächstes Meetup</p>
+              <p class="big">Geiselwind • 25.04.2026</p>
+              <p class="muted small">Details kannst du später als eigene Unterseite pflegen.</p>
+            </div>
+            <a class="btn" href="#contact">Info bekommen</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="wall" class="section alt">
+      <div class="container">
+        <h2>Wall of Fame</h2>
+        <p class="muted">Für den Start: statische Galerie. Später bauen wir Upload/Ordner-Automatik nach.</p>
+
+        <div class="gallery">
+          <figure class="shot">
+            <img src="./assets/placeholder-1.svg" alt="Build Platzhalter 1" />
+            <figcaption>Build #1 (Platzhalter)</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="./assets/placeholder-2.svg" alt="Build Platzhalter 2" />
+            <figcaption>Build #2 (Platzhalter)</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="./assets/placeholder-3.svg" alt="Build Platzhalter 3" />
+            <figcaption>Build #3 (Platzhalter)</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Kontakt</h2>
+        <div class="grid-2">
+          <div class="panel">
+            <h3>Schreib uns</h3>
+            <p class="muted">Für den Start: Kontakt per Link. Später: echtes Ticket-System.</p>
+            <div class="links">
+              <a class="link" href="#" id="contactMail">E-Mail</a>
+              <a class="link" href="#" id="contactTelegram">Telegram</a>
+            </div>
+          </div>
+          <div class="panel">
+            <h3>Regeln</h3>
+            <p class="muted">
+              Respekt, Sicherheit, klare Grenzen. Wer Stress bringt, ist raus – so bleibt’s für alle geil.
+            </p>
+            <ul class="list">
+              <li>Respektvoller Umgang</li>
+              <li>Kein Drama / keine Provokation</li>
+              <li>Treffen: Regeln gelten verbindlich</li>
+            </ul>
+          </div>
+        </div>
+
+        <footer class="footer">
+          <p class="muted small">© <span id="year"></span> E46 Clubhouse • Made with ❤️</p>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
